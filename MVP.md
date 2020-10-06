@@ -1,7 +1,7 @@
 Welcome to my aA_fullstack_project wiki!
 #  MVP List
 
-XXXXX, a Four Star Seafood clone, is an app that provides better access to the freshest seafood for chefs and home chefs alike.
+Ocean Star Seafood, a Four Star Seafood clone, is an app that provides better access to the freshest seafood for chefs and home chefs alike.
 
 ### 1. Hosting on Heroku (10/06/2020)
 
@@ -20,11 +20,12 @@ XXXXX, a Four Star Seafood clone, is an app that provides better access to the f
   + Users will have form for payment submission
 
 ### 5. Live Chat Modal (10/14/2020, 1 days)
-  + Logged in users can 'like' chirps
+  + Pop up Modal that lives on homepage
+  + Allows users to live chat with a representative
 
 ### 6. Dashboard and Profile (10/15/2020, 1 day)
   + Users have a private dashboard specials and limited availability items
-  + Users have a public profile of their own chirps
+  + Responsive pictures that show more information when clicked
 
 ### 7. Search Products (10/16/2020, 1 day)
   + Users can search for products through text bar navigation

@@ -5,4 +5,4 @@ Welcome to the Ocean Star Seafood wiki!
 [Ocean Star Seafood Live]()
 
 + [MVP list](https://github.com/bbowen1036/aA_fullstack_project/wiki/MVP)
-+ [Schema](schema)
++ [Schema](https://github.com/bbowen1036/aA_fullstack_project/wiki/Database-Schema)

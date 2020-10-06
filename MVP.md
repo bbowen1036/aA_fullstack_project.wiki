@@ -1,4 +1,3 @@
-Welcome to my aA_fullstack_project wiki!
 #  MVP List
 
 Ocean Star Seafood, a Four Star Seafood clone, is an app that provides better access to the freshest seafood for chefs and home chefs alike.
@@ -6,7 +5,7 @@ Ocean Star Seafood, a Four Star Seafood clone, is an app that provides better ac
 ### 1. Hosting on Heroku (10/06/2020)
 
 ### 2. New account creation, login, and guest/demo login (10/09/2020, 2 days)
-  + Users can sign up, sign in, log out
+  * Users can sign up, sign in, log out
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in
 
@@ -20,14 +19,14 @@ Ocean Star Seafood, a Four Star Seafood clone, is an app that provides better ac
   + Users will have form for payment submission
 
 ### 5. Live Chat Modal (10/14/2020, 1 days)
-  + Pop up Modal that lives on homepage
-  + Allows users to live chat with a representative
+  + Logged in users can 'like' chirps
 
-### 6. Dashboard and Profile (10/15/2020, 1 day)
-  + Users have a private dashboard specials and limited availability items
-  + Responsive pictures that show more information when clicked
+### 6. Products and Categories (10/16/2020, 2 day)
+  + When logged in Users have a private dashboard specials and limited availability items
+  + Main page has product displayed with pricing
+  + Button available to add product to shopping cart
 
-### 7. Search Products (10/16/2020, 1 day)
+### 7. Search Products (10/17/2020, 1 day)
   + Users can search for products through text bar navigation
 
-### 8. Production README (10/17/2020, 0.5 days)
+### 8. Production README (10/18/2020, 0.5 days)

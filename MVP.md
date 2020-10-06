@@ -19,7 +19,7 @@ Ocean Star Seafood, a Four Star Seafood clone, is an app that provides better ac
   + Users will have form for payment submission
 
 ### 5. Live Chat Modal (10/14/2020, 1 days)
-  + Logged in users can 'like' chirps
+  + Users can live chat with a representative to ask question about products before purchasing
 
 ### 6. Products and Categories (10/16/2020, 2 day)
   + When logged in Users have a private dashboard specials and limited availability items

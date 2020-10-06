@@ -29,19 +29,15 @@
 
 - index on `name, unique: true`
 
-## `favorites`
+## `email_subscriptions`
 
-| column name  | data type | details                        |
-| :----------- | :-------: | :----------------------------- |
-| `id`         |  integer  | not null, primary key          |
-| `user_id`    |  integer  | not null, indexed, foreign key |
-| `product_id`   |  integer  | not null, indexed, foreign key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
-
-- `user_id` references `users`
-- `product_id` references `products`
-- index on `[:product_id, :user_id], unique: true`
+| column name | data type | constraints         |
+|-------------|-----------|---------------------|
+| id          | integer   | primary key, unique |
+| name        | string    | not null            |
+| email       | string    | not null            |
+| created_at  | datetime  | not null            |
+| updated_at  | datetime  | not null            |
 
 ## `shopping_carts`
 
@@ -55,5 +51,6 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-
-
+- `user_id` references `users`
+- `product_id` references `products`
+- index on `[:product_id, :user_id], unique: true`

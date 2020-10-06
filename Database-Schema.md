@@ -49,11 +49,11 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
+| product_id  | integer   | not null, indexed, foreign key |
+| product_quantity | integer   | not null              |
 | resolved    | boolean   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-## `cart_items`
 
 
-// We don't need a separate index for `chirp_id` or `user_id` because the first index adds it for us.

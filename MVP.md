@@ -6,7 +6,7 @@ Ocean Star Seafood, a Four Star Seafood clone, is an app that provides better ac
 ### 1. Hosting on Heroku (10/06/2020)
 
 ### 2. New account creation, login, and guest/demo login (10/09/2020, 2 days)
-  * Users can sign up, sign in, log out
+  + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in
 

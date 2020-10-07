@@ -2,7 +2,7 @@
 
 Ocean Star Seafood, a Four Star Seafood clone, is an app that provides better access to the freshest seafood for chefs and home chefs alike.
 
-### 1. Hosting on Heroku ()
+### 1. Hosting on Heroku (0.5 days)
 
 ### 2. New account creation (2 days)
   * Users can sign up, sign in, log out

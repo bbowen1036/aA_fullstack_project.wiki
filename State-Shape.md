@@ -1,5 +1,4 @@
-
-***
+```
 {
 	entities: {
 		users: {
@@ -58,3 +57,4 @@
 		sessionErrors: ["Please enter correct username or password."],
 	}
 }
+```

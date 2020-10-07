@@ -27,7 +27,7 @@
 				price: 22.95,
 				category_id: [1]
 			}
-		}
+		},
 
 		shoppingCarts: {
 			2001: {
@@ -36,7 +36,7 @@
 				product_id: [1001, 1002],
 				product_quantity: 2
 			}
-		}
+		},
 
 		emailSubscriptions: {
 			501: {
@@ -44,7 +44,7 @@
 				name: 'Sponge Bob',
 				email: 'pineapplehouse@hotmail.com'
 			}
-		}
+		},
 	},
 	session: {
 		currentUser: 1

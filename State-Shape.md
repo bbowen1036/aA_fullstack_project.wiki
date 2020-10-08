@@ -18,12 +18,12 @@
 			1001: {
 				id: 1001,
 				name: 'Local Wild King Salmon',
-				price: 23.95,
+				price: 23.95
 			}
 			1002: {
 				id: 1002,
 				name: 'Tuna Steaks, Yellowfin',
-				price: 22.95,
+				price: 22.95
 			}
 		},
 

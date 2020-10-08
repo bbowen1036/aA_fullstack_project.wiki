@@ -29,6 +29,21 @@
 			}
 		},
 
+                categories: {
+			201: {
+				id: 201,
+				category: 'Finfish'
+			}
+			202: {
+				id: 202,
+				category: 'Shellfish'
+			}
+			203: {
+				id: 203,
+				category: 'Charcuterie'
+			}
+		},
+
 		shoppingCarts: {
 			2001: {
 				id: 2001,

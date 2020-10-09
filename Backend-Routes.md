@@ -27,3 +27,9 @@
 + `PATCH /api/email_subscriptions/:id` - edits user's mailing list information
 + `DELETE /api/email_subscriptions/:id` - removes user from mailing list
 ---
+### `shopping_cart`
++ `GET /api/cart` - allows users to make puchases without signing in 
++ `POST /api/cart` - adds an item to the cart 
++ `GET /api/cart/:id` - shows state of the cart for each user
++ `DELETE /api/cart/cart_item` - removes an item from the cart
+---
